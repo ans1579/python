@@ -39,10 +39,10 @@ result = mod2.mul(3, 4)
 print(result)
 
 # 모듈을 나눠서 관리할때는 패키지를 사용한다. 
-import tjoeun.mod3
+import pythonbasic.himedia.mod3
 # 패키지명까지 포함한 형태로 함수를 호출한다. 
-tjoeun.mod3.sum1To10()
+pythonbasic.himedia.mod3.sum1To10()
 
 # 이와같이 특정 함수만 임포트하면 패키지명은 생략할 수 있다. 
-from tjoeun.mod3 import sum1To10
+from pythonbasic.himedia.mod3 import sum1To10
 sum1To10()

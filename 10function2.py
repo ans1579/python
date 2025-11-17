@@ -86,7 +86,6 @@ def product(*args):
         result *= a
     #계산된 결과 24를 반환한다.
     return result
-    return result
 #함수 호출시 4개의 인수를 전달한다.
 print(product(1, 2, 3, 4))
 
