@@ -9,8 +9,8 @@ curs = conn.cursor()
 '''f-String을 통해 쿼리문 작성. 변수를 문자열에 즉시 적용할 수 
 있어 편리하다. input() 함수를 통해 사용자가 입력한 내용을 
 문자열에 즉시 반영한다. '''
-sql = f"""INSERT INTO board (title, content, id)
-	VALUES ('{input('제목:')}', '{input('내용:')}', 'korea')"""
+sql = f"""INSERT INTO board (title, content, id) VALUES ('{input('제목:')}', '{input('내용:')}', 'korea')"""
+
 try:    
     #쿼리문 실행
     curs.execute(sql)

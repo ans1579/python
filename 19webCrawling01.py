@@ -21,18 +21,18 @@ if response.status_code == 200:
     
     # CSS셀렉터를 통해 원하는 엘리먼트를 추출한다.
     title1_1 = soup.select_one('#s_content > div.section > ul > li:nth-child(1) > dl > dt')
-    # print("추출1_1:", title1_1)
+    print("추출1_1:", title1_1)
     
     #파이어폭스에서의 셀렉터를 통해 추출
     # title1_2 = soup.select_one('.basic1 > li:nth-child(1) > dl:nth-child(2) > dt:nth-child(1)')
     # print("추출1_2:", title1_2)
     
     text = title1_1.get_text()
-    # print("추출2:", text)
+    print("추출2:", text)
     
     # 검색결과 부분에서 <li>태그로 반복되는 부분을 크롤링한다.
     ul = soup.select_one('ul.basic1')
-    # print("추출3:", ul)
+    print("추출3:", ul)
     
     #지식인에서 검색된 목록중에서 제목만 텍스트로 뽑아서 출력한다.
     print("추출4")

@@ -7,7 +7,7 @@ c:> pip3 install pymysql
 import pymysql
 
 # MySQL 연결
-conn = pymysql.connect(host='localhost', user='sample_user',
+conn = pymysql.connect(host='localhost', user='hm01',
                        password='1234', db='sample_db', charset='utf8')
 '''
     , cursorclass=pymysql.cursors.DictCursor

@@ -7,10 +7,7 @@ conn = pymysql.connect(host='localhost', user='sample_user',
 curs = conn.cursor()
 
 #쿼리 작성시 format() 함수를 통해 문자열을 인덱스로 매칭한다.
-sql = """UPDATE board
-            SET title='{1}', content='{2}'
-            WHERE num={0}
-      """.format(input('수정할일련번호:'), input('제목'), input('내용'))
+sql = """UPDATE board SET title='{1}', content='{2}' WHERE num={0}""".format(input('수정할일련번호:'), input('제목'), input('내용'))
 try:    
     curs.execute(sql)
     conn.commit()

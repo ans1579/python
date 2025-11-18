@@ -5,11 +5,11 @@ from bs4 import BeautifulSoup
 response = requests.get('https://www.koreabaseball.com/Record/Player/HitterBasic/BasicOld.aspx?sort=HRA_RT')
 html = response.text
 soup = BeautifulSoup(html, 'html.parser')
-# print(soup)
+print(soup)
 
 #타이틀 엘리먼트 가져오기
-title = soup.select_one('#contents > h4')
-# print("title 요소: ",title)
+title = soup.select_one('#cphContents_cphContents_cphContents_udpContent > h4')
+print("title 요소: ",title)
 
 #타이틀 텍스트만 추출하기
 title_text = title.get_text()
@@ -17,7 +17,7 @@ print("title 텍스트: ", title_text)
 
 #타자기록 테이블 가져오기
 record_table = soup.select_one('#cphContents_cphContents_cphContents_udpContent > div.record_result > table')
-# print("타자기록 요소 :", record_tr)
+print("타자기록 요소 :", record_table)
 
 # <tr>태그를 가져온 후 갯수만큼 반복하여 파싱한다.
 record_tr = soup.select_one('#cphContents_cphContents_cphContents_udpContent > div.record_result > table > tbody')
